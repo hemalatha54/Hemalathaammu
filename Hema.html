@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hemalatha | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans text-gray-800">
+  <!-- Navbar -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-indigo-600">Hemalatha</h1>
+      <nav>
+        <ul class="flex space-x-6 text-gray-600 font-medium">
+          <li><a href="#about" class="hover:text-indigo-600">About</a></li>
+          <li><a href="#hobbies" class="hover:text-indigo-600">Hobbies</a></li>
+          <li><a href="#projects" class="hover:text-indigo-600">Projects</a></li>
+          <li><a href="#contact" class="hover:text-indigo-600">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-indigo-600 text-white text-center py-20">
+    <h2 class="text-4xl font-bold">Hi, I'm Hemalatha 👋</h2>
+    <p class="mt-4 text-lg">A passionate learner and aspiring developer.</p>
+    <button id="learnMoreBtn" class="mt-6 px-6 py-3 bg-white text-indigo-600 font-semibold rounded-lg shadow hover:bg-gray-100 transition">
+      Learn More
+    </button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="max-w-5xl mx-auto py-16 px-4">
+    <h3 class="text-3xl font-bold text-center text-indigo-600">About Me</h3>
+    <p class="mt-6 text-center text-lg">
+      I am Hemalatha, and this is my simple portfolio. I love learning new technologies, 
+      building creative projects, and growing my skills in web development.
+    </p>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section id="hobbies" class="bg-gray-50 py-16 px-4">
+    <h3 class="text-3xl font-bold text-center text-indigo-600">My Hobbies</h3>
+    <div class="grid md:grid-cols-2 gap-8 mt-10 max-w-6xl mx-auto">
+      <!-- Reading Books -->
+      <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-2">📚 Reading Books</h4>
+        <p class="text-gray-600">
+          I enjoy reading books as it helps me gain knowledge, relax my mind, 
+          and explore new perspectives. It keeps me inspired and creative.
+        </p>
+      </div>
+      <!-- Gardening -->
+      <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-2">🌱 Gardening</h4>
+        <p class="text-gray-600">
+          Gardening gives me peace and happiness. Growing plants, flowers, 
+          and vegetables connects me with nature and teaches patience.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-16 px-4">
+    <h3 class="text-3xl font-bold text-center text-indigo-600">My Projects</h3>
+    <div class="grid md:grid-cols-3 gap-8 mt-10 max-w-6xl mx-auto">
+      <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-2">Project One</h4>
+        <p class="text-gray-600">A short description of my project.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-2">Project Two</h4>
+        <p class="text-gray-600">Another project showcasing my skills.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
+        <h4 class="text-xl font-semibold mb-2">Project Three</h4>
+        <p class="text-gray-600">Something cool that I created.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-gray-50 py-16 px-4">
+    <h3 class="text-3xl font-bold text-center text-indigo-600">Contact Me</h3>
+    <form class="mt-8 space-y-6 bg-white shadow-md rounded-xl p-8 max-w-3xl mx-auto">
+      <input type="text" placeholder="Your Name" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" required>
+      <input type="email" placeholder="Your Email" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" required>
+      <textarea placeholder="Your Message" rows="4" class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+      <button type="submit" class="w-full bg-indigo-600 text-white py-3 rounded-lg font-semibold hover:bg-indigo-700 transition">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-indigo-600 text-white text-center py-6">
+    <p>© 2025 Hemalatha. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    document.getElementById("learnMoreBtn").addEventListener("click", () => {
+      document.getElementById("about").scrollIntoView({ behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>
